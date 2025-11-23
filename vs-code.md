@@ -27,3 +27,5 @@ Bash<br/>
 sudo apt install apt-transport-https<br/>
 sudo apt update<br/>
 sudo apt install code # or code-insiders<br/>
+
+[Lähde](https://code.visualstudio.com/docs/setup/linux)
