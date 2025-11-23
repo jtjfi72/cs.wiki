@@ -1,6 +1,6 @@
-echo "code code/add-microsoft-repo boolean true" | sudo debconf-set-selections
+echo "code code/add-microsoft-repo boolean true" | sudo debconf-set-selections<br/>
 <br/>
-Run the following script to install the signing key:
+Run the following script to install the signing key:<br/>
 <br/>
 Bash<br/>
 <br/>
