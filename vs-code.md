@@ -19,6 +19,7 @@ Suites: stable<br/>
 Components: main<br/>
 Architectures: amd64,arm64,armhf<br/>
 Signed-By: /usr/share/keyrings/microsoft.gpg<br/>
+<br/>
 Lastly, update the package cache and install the package:<br/>
 <br/>
 Bash<br/>
