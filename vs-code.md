@@ -9,7 +9,7 @@ wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > mi
 sudo install -D -o root -g root -m 644 microsoft.gpg /usr/share/keyrings/microsoft.gpg <br/>
 rm -f microsoft.gpg <br/>
 <br/>
-Create a /etc/apt/sources.list.d/vscode.sources file with the following contents to add a reference to the upstream package repository:
+Create a /etc/apt/sources.list.d/vscode.sources file with the following contents to add a reference to the upstream package repository:<br/>
 <br/>
 Text<br/>
 <br/>
